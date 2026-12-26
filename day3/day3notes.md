@@ -30,3 +30,22 @@ elif condtion2:
 else:
     do this
 ```
+## multiple if 
+
+```python
+if condition1:
+    do A
+if condition2:
+    do B
+if conditon3:
+    do C
+
+```
+
+## Logical Operators
+* AND - here both compariosn have to be true. that is A and B have tp be true for it to be true
+* OR - used if you want one condition to be true
+* NOT - this negates or reverse the condtion. so true becomes false and false become true.
+
+## Ascii Art
+* use three single quotes form the print() function to add an ASCII art
